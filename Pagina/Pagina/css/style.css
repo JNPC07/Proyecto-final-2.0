@@ -1,0 +1,16 @@
+h1 {
+    color: #f9faf9; /* El color de la cabecera */
+    font-size: 32px; /* El tamaño de la fuente de la cabecera */
+    font-family: Summit, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif,  sans-serif; /* Familia de fuentes */
+    font-size: 16px; /* El tamaño de la fuente principal en el tag <p></p> */
+    color: #000000; /* El color del texto*/ 
+    text-align: center;
+    margin: 5cm;
+}
+
+
+
